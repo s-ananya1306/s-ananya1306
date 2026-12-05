@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Ananya! 👋
 
-<!--
-**s-ananya1306/s-ananya1306** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science & Engineering Graduate specializing in Data Science.
 
-Here are some ideas to get you started:
+🤖 Interested in Artificial Intelligence, Machine Learning, Computer Vision, and Embodied AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔬 Research Intern at NITK, Surathkal – worked on safety frameworks for LLM-guided embodied AI.
+
+📄 IEEE TENSYMP 2026 Research Paper – Published in IEEE Xplore.
+
+🏆 Winner – Inception World Model Hackathon II (Team Oneiros).
+
+💻 **Technical Skills:** Python, SQL, Java, Power BI, Machine Learning, TensorFlow, OpenCV, Pandas, NumPy, FastAPI.
+
+🚀 Passionate about building intelligent systems, exploring emerging AI technologies, and solving real-world problems through innovation.
