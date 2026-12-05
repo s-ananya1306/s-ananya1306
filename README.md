@@ -1,4 +1,4 @@
-# Hi, I'm Ananya! 👋
+# Hi, I'm S Ananya! 👋
 
 🎓 Computer Science & Engineering Graduate specializing in Data Science.
 
